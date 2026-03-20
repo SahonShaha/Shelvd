@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelvd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════ HEADER ══ -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="wordmark">Shelvd</a>
+
+            <nav class="main-nav">
+                <a href="#" class="nav-link active">Home</a>
+                <a href="#" class="nav-link">Films</a>
+                <a href="#" class="nav-link">Members</a>
+                <a href="#" class="nav-link">Journal</a>
+            </nav>
+
+            <div class="header-search">
+                <svg viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M13 13l3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <input type="text" placeholder="Search books, authors, ISBN…">
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="btn-sign-in">Sign in</a>
+                <a href="#" class="btn-create">Create account</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ══════════════════════════════════════════════ HERO ══ -->
+    <section class="hero">
+        <div class="hero-bg-books" aria-hidden="true">
+            <!-- decorative blurred book spines -->
+            <div class="spine s1"></div>
+            <div class="spine s2"></div>
+            <div class="spine s3"></div>
+            <div class="spine s4"></div>
+            <div class="spine s5"></div>
+            <div class="spine s6"></div>
+            <div class="spine s7"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Welcome!</p>
+            <h1 class="hero-headline">Don't be afraid to read.<br>Stay performative.</h1>
+            <p class="hero-sub">Shelvd is a shit ass vibe coded website.</p>
+            <a href="#" class="btn-hero">Get started — we'll steal all your data</a>
+        </div>
+    </section>
+
+    <!-- HARDCODED POPULAR BOOKS -->
+    <section class="section popular-section">
+        <div class="section-header">
+            <div>
+                <span class="section-label">THIS WEEK</span>
+                <h2 class="section-title">Popular Books</h2>
+            </div>
+            <a href="#" class="see-more">More popular books →</a>
+        </div>
+
+        <div class="book-grid">
+
+            <article class="book-card" data-title="The Secret History" data-author="Donna Tartt">
+                <div class="book-cover" style="background: linear-gradient(160deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+                    <span class="cover-text">THE SECRET HISTORY</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★★</div>
+                    <span class="rating-count">4.6k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="Piranesi" data-author="Susanna Clarke">
+                <div class="book-cover" style="background: linear-gradient(160deg, #2d4a22 0%, #4a7c59 50%, #6b9e7a 100%);">
+                    <span class="cover-text">PIRANESI</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★½</div>
+                    <span class="rating-count">3.2k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="Babel" data-author="R.F. Kuang">
+                <div class="book-cover" style="background: linear-gradient(160deg, #2c1810 0%, #8b3a2a 50%, #c0614a 100%);">
+                    <span class="cover-text">BABEL</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★★</div>
+                    <span class="rating-count">5.1k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="Tomorrow, and Tomorrow, and Tomorrow" data-author="Gabrielle Zevin">
+                <div class="book-cover" style="background: linear-gradient(160deg, #0d1b2a 0%, #1b4332 50%, #40916c 100%);">
+                    <span class="cover-text">TOMORROW×3</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★½</div>
+                    <span class="rating-count">4.8k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="Fourth Wing" data-author="Rebecca Yarros">
+                <div class="book-cover" style="background: linear-gradient(160deg, #1a0533 0%, #4a1080 50%, #7b2d8b 100%);">
+                    <span class="cover-text">FOURTH WING</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★</div>
+                    <span class="rating-count">6.3k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="Intermezzo" data-author="Sally Rooney">
+                <div class="book-cover" style="background: linear-gradient(160deg, #1c1c1c 0%, #3d3d3d 50%, #6e6e6e 100%);">
+                    <span class="cover-text">INTERMEZZO</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★½</div>
+                    <span class="rating-count">2.9k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="James" data-author="Percival Everett">
+                <div class="book-cover" style="background: linear-gradient(160deg, #2b1d0e 0%, #7a4e2d 50%, #b5834a 100%);">
+                    <span class="cover-text">JAMES</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★★</div>
+                    <span class="rating-count">3.7k</span>
+                </div>
+            </article>
+
+            <article class="book-card" data-title="All Fours" data-author="Miranda July">
+                <div class="book-cover" style="background: linear-gradient(160deg, #0e2033 0%, #1a4a6e 50%, #2e7bb5 100%);">
+                    <span class="cover-text">ALL FOURS</span>
+                </div>
+                <div class="book-meta">
+                    <div class="star-rating">★★★★</div>
+                    <span class="rating-count">2.1k</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ RECENT REVIEWS + ACTIVITY ══ -->
+    <div class="two-col-layout section">
+
+        <!-- Recent Reviews -->
+        <section class="reviews-col">
+            <div class="section-header">
+                <div>
+                    <span class="section-label">COMMUNITY</span>
+                    <h2 class="section-title">Recent Reviews</h2>
+                </div>
+                <a href="#" class="see-more">More reviews →</a>
+            </div>
+
+            <div class="review-list">
+
+                <article class="review-card">
+                    <div class="review-cover" style="background: linear-gradient(160deg, #1a1a2e, #0f3460);"><span>SH</span></div>
+                    <div class="review-body">
+                        <div class="review-top">
+                            <span class="review-book">The Secret History</span>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">"A slow-burn literary masterpiece. Tartt's prose is suffocating in the best possible way — you feel the Vermont cold, the moral rot, the impossible beauty of it all."</p>
+                        <div class="review-author">
+                            <div class="avatar av1">MR</div>
+                            <span>margotreads</span>
+                            <span class="review-date">· 2h ago</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-cover" style="background: linear-gradient(160deg, #2c1810, #c0614a);"><span>B</span></div>
+                    <div class="review-body">
+                        <div class="review-top">
+                            <span class="review-book">Babel</span>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">"Kuang writes about colonialism, language, and loss with such fury and precision. This book broke me and built me back up. Required reading."</p>
+                        <div class="review-author">
+                            <div class="avatar av2">TK</div>
+                            <span>thelastkite</span>
+                            <span class="review-date">· 5h ago</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-cover" style="background: linear-gradient(160deg, #2d4a22, #6b9e7a);"><span>P</span></div>
+                    <div class="review-body">
+                        <div class="review-top">
+                            <span class="review-book">Piranesi</span>
+                            <span class="review-stars">★★★★½</span>
+                        </div>
+                        <p class="review-text">"I've never read anything like this. A labyrinthine house that breathes, a narrator who doesn't know what he doesn't know. Pure, strange, unforgettable."</p>
+                        <div class="review-author">
+                            <div class="avatar av3">SF</div>
+                            <span>sevenfables</span>
+                            <span class="review-date">· 1d ago</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Right: Activity + Prompts -->
+        <aside class="sidebar-col">
+
+            <div class="sidebar-widget">
+                <span class="section-label">JUST LOGGED</span>
+                <h2 class="section-title" style="margin-bottom: 16px;">Friend Activity</h2>
+                <ul class="activity-list">
+                    <li class="activity-item">
+                        <div class="avatar av4">JL</div>
+                        <div class="activity-text">
+                            <strong>jadelane</strong> logged <em>Intermezzo</em>
+                            <div class="activity-stars">★★★½</div>
+                        </div>
+                        <span class="activity-time">14m</span>
+                    </li>
+                    <li class="activity-item">
+                        <div class="avatar av5">OW</div>
+                        <div class="activity-text">
+                            <strong>owenwright</strong> added <em>James</em> to their shelf
+                        </div>
+                        <span class="activity-time">1h</span>
+                    </li>
+                    <li class="activity-item">
+                        <div class="avatar av1">MR</div>
+                        <div class="activity-text">
+                            <strong>margotreads</strong> reviewed <em>Fourth Wing</em>
+                            <div class="activity-stars">★★★★</div>
+                        </div>
+                        <span class="activity-time">3h</span>
+                    </li>
+                    <li class="activity-item">
+                        <div class="avatar av2">TK</div>
+                        <div class="activity-text">
+                            <strong>thelastkite</strong> is currently reading <em>All Fours</em>
+                        </div>
+                        <span class="activity-time">6h</span>
+                    </li>
+                    <li class="activity-item">
+                        <div class="avatar av6">NP</div>
+                        <div class="activity-text">
+                            <strong>noirpages</strong> logged <em>Tomorrow×3</em>
+                            <div class="activity-stars">★★★★★</div>
+                        </div>
+                        <span class="activity-time">9h</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-widget cta-widget">
+                <h3>Log a book you've read</h3>
+                <p>Tell the world what you think of the books you've read. Add them to your diary.</p>
+                <div class="mini-search">
+                    <input type="text" placeholder="Search for a book…">
+                    <button>Log it</button>
+                </div>
+            </div>
+
+        </aside>
+    </div>
+
+    <!-- ════════════════════════════════════════ CURATED LISTS ══ -->
+    <section class="section lists-section">
+        <div class="section-header">
+            <div>
+                <span class="section-label">CURATED</span>
+                <h2 class="section-title">Popular Lists</h2>
+            </div>
+            <a href="#" class="see-more">More lists →</a>
+        </div>
+
+        <div class="lists-grid">
+            <article class="list-card">
+                <div class="list-covers">
+                    <div class="lc lc1" style="background:linear-gradient(135deg,#1a1a2e,#0f3460)"></div>
+                    <div class="lc lc2" style="background:linear-gradient(135deg,#2c1810,#c0614a)"></div>
+                    <div class="lc lc3" style="background:linear-gradient(135deg,#2d4a22,#6b9e7a)"></div>
+                    <div class="lc lc4" style="background:linear-gradient(135deg,#1a0533,#7b2d8b)"></div>
+                </div>
+                <div class="list-info">
+                    <h4>Dark Academia Must-Reads</h4>
+                    <p>32 books · by <em>margotreads</em></p>
+                </div>
+            </article>
+
+            <article class="list-card">
+                <div class="list-covers">
+                    <div class="lc lc1" style="background:linear-gradient(135deg,#0e2033,#2e7bb5)"></div>
+                    <div class="lc lc2" style="background:linear-gradient(135deg,#2b1d0e,#b5834a)"></div>
+                    <div class="lc lc3" style="background:linear-gradient(135deg,#1c1c1c,#6e6e6e)"></div>
+                    <div class="lc lc4" style="background:linear-gradient(135deg,#0d1b2a,#40916c)"></div>
+                </div>
+                <div class="list-info">
+                    <h4>2024 Booker Prize Longlist</h4>
+                    <p>13 books · by <em>noirpages</em></p>
+                </div>
+            </article>
+
+            <article class="list-card">
+                <div class="list-covers">
+                    <div class="lc lc1" style="background:linear-gradient(135deg,#3d0000,#c00)"></div>
+                    <div class="lc lc2" style="background:linear-gradient(135deg,#001a33,#005fa3)"></div>
+                    <div class="lc lc3" style="background:linear-gradient(135deg,#1a2e00,#6a9e00)"></div>
+                    <div class="lc lc4" style="background:linear-gradient(135deg,#2d1a00,#b07d00)"></div>
+                </div>
+                <div class="list-info">
+                    <h4>If You Loved Station Eleven…</h4>
+                    <p>18 books · by <em>sevenfables</em></p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════ FOOTER ══ -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="wordmark small">Shelvd</span>
+                <p>Track the books you've read.<br>Save those you want to read.<br>Tell your friends what's good.</p>
+            </div>
+            <nav class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+                <a href="#">Pro</a>
+                <a href="#">API</a>
+                <a href="#">Films</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 Shelvd. Built with Spring Boot.</span>
+        </div>
+    </footer>
+
+    <!-- ══════════════════════════════════════ LOG MODAL ══ -->
+    <div class="modal-overlay" id="logModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <h2 class="modal-title">Log a Book</h2>
+            <div class="modal-search-row">
+                <input type="text" class="modal-input" placeholder="Book title or author…" id="modalSearch">
+            </div>
+            <div class="modal-fields">
+                <label>Date read</label>
+                <input type="date" class="modal-input">
+                <label>Your rating</label>
+                <div class="modal-stars" id="modalStars">
+                    <span class="mstar" data-val="1">★</span>
+                    <span class="mstar" data-val="2">★</span>
+                    <span class="mstar" data-val="3">★</span>
+                    <span class="mstar" data-val="4">★</span>
+                    <span class="mstar" data-val="5">★</span>
+                </div>
+                <label>Review (optional)</label>
+                <textarea class="modal-textarea" placeholder="What did you think?"></textarea>
+                <label>Add to shelf</label>
+                <div class="shelf-chips">
+                    <button class="chip active">Read</button>
+                    <button class="chip">Currently Reading</button>
+                    <button class="chip">Want to Read</button>
+                </div>
+            </div>
+            <button class="btn-hero" style="width:100%;margin-top:12px;" onclick="closeModal()">Save entry</button>
+        </div>
+    </div>
+
+    <script>
+        // ── Hover tooltips on book cards ──
+        document.querySelectorAll('.book-card').forEach(card => {
+            card.addEventListener('mouseenter', () => card.classList.add('hovered'));
+            card.addEventListener('mouseleave', () => card.classList.remove('hovered'));
+        });
+
+        // ── Modal ──
+        function openModal() {
+            document.getElementById('logModal').classList.add('active');
+        }
+        function closeModal() {
+            document.getElementById('logModal').classList.remove('active');
+        }
+        document.querySelector('.btn-hero').addEventListener('click', e => {
+            if (!document.getElementById('logModal').classList.contains('active')) openModal();
+        });
+        document.getElementById('logModal').addEventListener('click', e => {
+            if (e.target === e.currentTarget) closeModal();
+        });
+
+        // ── Star rating in modal ──
+        const stars = document.querySelectorAll('.mstar');
+        stars.forEach(star => {
+            star.addEventListener('mouseover', () => {
+                const val = +star.dataset.val;
+                stars.forEach(s => s.classList.toggle('lit', +s.dataset.val <= val));
+            });
+            star.addEventListener('click', () => {
+                const val = +star.dataset.val;
+                stars.forEach(s => {
+                    s.classList.toggle('lit', +s.dataset.val <= val);
+                    s.classList.toggle('selected', +s.dataset.val <= val);
+                });
+            });
+        });
+        document.getElementById('modalStars').addEventListener('mouseleave', () => {
+            stars.forEach(s => { if (!s.classList.contains('selected')) s.classList.remove('lit'); });
+        });
+
+        // ── Shelf chips ──
+        document.querySelectorAll('.chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                chip.closest('.shelf-chips').querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+            });
+        });
+
+        // ── Mini search log button ──
+        document.querySelector('.mini-search button').addEventListener('click', openModal);
+    </script>
+</body>
+</html>
